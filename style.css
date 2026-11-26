@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  background: #101020;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Обращаемся к <div class="panel"> через точку */
+.panel {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  z-index: 10;
+  background: rgba(25, 25, 45, 1);
+  color: #ffffff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #3b3b5c;
+}
+
+
+.panel h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+.panel p {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+.panel span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fcff4f;
+}
+
+/* Обращаемся к <button id="filter-btn"> через решётку */
+#filter-btn {
+  background: #27ff56;
+  color: #0f172a;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Подсветка кнопки при наведении мышки — это тоже делает CSS, без JS */
+#filter-btn:hover {
+  background: #6af375;
+}
